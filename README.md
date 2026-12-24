@@ -22,6 +22,7 @@ RPCS3: [v0.0.40 Alpha](https://github.com/RPCS3/rpcs3/releases/tag/v0.0.40)
 Audacity: [3.7.8](https://github.com/audacity/audacity/releases/tag/Audacity-3.7.8)
 
 ## Self-Hosted Services
+Jellyfin: [v10.11.5](https://github.com/jellyfin/jellyfin/releases/tag/v10.11.5)\
 Mastodon: [v4.4.2](https://github.com/mastodon/mastodon/releases/tag/v4.4.2)\
 PeerTube: [v8.3.2](https://github.com/Chocobozzz/PeerTube/releases/tag/v8.3.2)
 
