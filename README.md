@@ -15,6 +15,7 @@ TWiLightMenu: [v27.25.1](https://github.com/DS-Homebrew/TWiLightMenu/releases/ta
 ## Emulation
 
 86Box: [v5.0 [build 7600]](https://github.com/86Box/86Box/releases/tag/v5.0)\
+Dolphin Emulator: [2609b](https://dolphin-emu.org/download/release/2609b/)\
 PPSSPP: [v1.19.3](https://github.com/hrydgard/ppsspp/releases/tag/v1.19.3)\
 RPCS3: [v0.0.40 Alpha](https://github.com/RPCS3/rpcs3/releases/tag/v0.0.40)
 
