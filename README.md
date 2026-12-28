@@ -16,8 +16,11 @@ TWiLightMenu: [v27.25.1](https://github.com/DS-Homebrew/TWiLightMenu/releases/ta
 
 86Box: [v5.0 [build 7600]](https://github.com/86Box/86Box/releases/tag/v5.0)\
 Dolphin Emulator: [2603](https://dolphin-emu.org/download/release/2603/)\
+PCSX2: [v2.6.1](https://github.com/PCSX2/pcsx2/releases/tag/v2.6.1)\
 PPSSPP: [v1.19.3](https://github.com/hrydgard/ppsspp/releases/tag/v1.19.3)\
-RPCS3: [v0.0.40 Alpha](https://github.com/RPCS3/rpcs3/releases/tag/v0.0.40)
+RPCS3: [v0.0.40 Alpha](https://github.com/RPCS3/rpcs3/releases/tag/v0.0.40)\
+snes9x: [v1.63](https://github.com/snes9xgit/snes9x/releases/tag/1.63)\
+XEMU: [v0.8.130](https://github.com/xemu-project/xemu/releases/tag/v0.8.130)
 
 ## Multimedia
 Audacity: [3.7.8](https://github.com/audacity/audacity/releases/tag/Audacity-3.7.8)
