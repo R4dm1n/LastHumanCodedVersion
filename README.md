@@ -3,6 +3,15 @@ A self-crafted list of programs with their last known versions before they allow
 
 Feel free to add to this list. It might be inaccurate as some of it judges on whether or not Claude/Codex/Copilot is a contributor, or a successful merge request that uses AI assistance.
 
+## Accessories
+|Program|Version|Platform|
+|-------|-------|--------|
+|ShareX<sub>1</sub>|[v17.1.0](https://github.com/ShareX/ShareX/releases/tag/v17.1.0)<sub>2</sub> [v21.1.1](https://github.com/ShareX/ShareX-Classic/releases/tag/v21.1.1)<sub>3</sub>|Windows|
+
+<sub>1. Spun off to a different fork called ShareX Classic.</sub>\
+<sub>2. Last version before codebase was upgraded to .NET 9.0 or newer. Newer frameworks are vibecoded, but the program itself is not.</sub>\
+<sub>3. .NET Framework version itself is vibecoded.</sub>
+
 ## CAD & Development
 |Porgram|Version|Platform|
 |-------|-------|--------|
@@ -32,15 +41,18 @@ Feel free to add to this list. It might be inaccurate as some of it judges on wh
 
 |Program|Version|Platform|
 |-------|-------|--------|
-|Paint.NET<sub>1</sub>|[5.1.12](https://sourceforge.net/projects/paint-net.mirror/files/v5.1.12/)|Windows|
+|Paint.NET|[5.0.12](https://paintnet.en.uptodown.com/windows/download/116210231)<sub>2</sub> [5.1.12](https://sourceforge.net/projects/paint-net.mirror/files/v5.1.12/)<sub>1 3</sub>|Windows|
 
-<sub>1 Unconfirmed if future PDN versions are built with LLMs, but to be safe this is the last version before a Claude-made Wine prototype was made</sub>
+<sub>1. Unconfirmed if future PDN versions are built with LLMs, but to be safe this is the last version before a Claude-made Wine prototype was made</sub>\
+<sub>2. Last version before codebase was upgraded to .NET 9.0 or newer. Newer frameworks are vibecoded, but the program itself is not.</sub>\
+<sub>3. .NET Framework version itself is vibecoded.</sub>
 
 ## Multimedia
 
 |Program|Version|Platform|
 |-------|-------|--------|
 |Audacity|[3.7.8](https://github.com/audacity/audacity/releases/tag/Audacity-3.7.8)|Win, Mac & Linux|
+
 
 ## Self-Hosted Services
 |Program|Version|Platform|
