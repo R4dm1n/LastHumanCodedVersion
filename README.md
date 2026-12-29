@@ -9,7 +9,7 @@ Feel free to add to this list. It might be inaccurate as some of it judges on wh
 |ShareX<sub>1</sub>|[v17.1.0](https://github.com/ShareX/ShareX/releases/tag/v17.1.0)<sub>2</sub> [v21.1.1](https://github.com/ShareX/ShareX-Classic/releases/tag/v21.1.1)<sub>3</sub>|Windows|
 
 <sub>1. Spun off to a different fork called ShareX Classic.</sub>\
-<sub>2. Last version before codebase was upgraded to .NET 9.0 or newer. Newer frameworks are vibecoded, but the program itself is not.</sub>\
+<sub>2. Last version before codebase was upgraded to .NET 9.0 or newer. Newer frameworks are vibecoded, but the program itself (specifically ShareX Classic) is not.</sub>\
 <sub>3. .NET Framework version itself is vibecoded.</sub>
 
 ## CAD & Development
