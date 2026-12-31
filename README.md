@@ -15,6 +15,7 @@ Feel free to add to this list. It might be inaccurate as some of it judges on wh
 ## CAD & Development
 |Porgram|Version|Platform|
 |-------|-------|--------|
+|Blender|[5.0.1](https://download.blender.org/release/Blender5.0/)|Win, Mac & Linux|
 |FreeCAD|[1.1.0rc1](https://github.com/FreeCAD/FreeCAD/releases/tag/1.1rc1)|Win, Mac & Linux|
 |Godot|[4.7.2](https://github.com/godotengine/godot/releases/tag/4.7.2-stable)|Win, Mac & Linux|
 
