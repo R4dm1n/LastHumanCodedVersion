@@ -23,6 +23,7 @@ Feel free to add to this list. It might be inaccurate as some of it judges on wh
 
 |Porgram|Version|Platform|
 |-------|-------|--------|
+|Nintendont|06-02-26 ([DOL](https://github.com/FIX94/Nintendont/blob/0f69235b99099ef2851a5f6b7b0e349c572237e8/loader/loader.dol?raw=true)) ([XML](https://github.com/FIX94/Nintendont/blob/0f69235b99099ef2851a5f6b7b0e349c572237e8/nintendont/meta.xml?raw=true)) ([PNG](https://github.com/FIX94/Nintendont/blob/0f69235b99099ef2851a5f6b7b0e349c572237e8/nintendont/icon.png?raw=true))|Nintendo Wii|
 |nds-bootstrap|[v2.17.0](https://github.com/DS-Homebrew/nds-bootstrap/releases/tag/v2.17.0)|Nintendo DSi|
 |TWiLightMenu|[v27.25.1](https://github.com/DS-Homebrew/TWiLightMenu/releases/tag/v27.25.1)|Nintendo DSi|
 
